@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Abhijith P V</title>
+  <desc id="d">AI developer in Bahrain. I build AI apps end to end. Looking for Forward Deployed Engineer and AI Solutions Engineer roles.</desc>
+  <defs>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".11"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="blinds" width="1200" height="26" patternUnits="userSpaceOnUse" patternTransform="skewY(-14)">
+      <rect width="1200" height="13" fill="url(#light)"/>
+    </pattern>
+    <style>
+      .name{font:400 84px Georgia,'Times New Roman',serif;fill:#fff;letter-spacing:-1px}
+      .type{font:700 26px 'Courier New',Courier,monospace;fill:#e8e8e8}
+      .small{font:400 15px Georgia,serif;fill:#8a8a8a;letter-spacing:.5px}
+      .stamp{font:700 20px 'Courier New',Courier,monospace;fill:none;stroke:#bdbdbd;stroke-width:.9;letter-spacing:4px}
+      .l{opacity:0;animation:15s linear infinite}
+      .c{animation:15s infinite;transform-box:fill-box;transform-origin:left center}
+      #l1{animation-name:s1}#l2{animation-name:s2}#l3{animation-name:s3}
+      #c1{animation-name:r1}#c2{animation-name:r2}#c3{animation-name:r3}
+      @keyframes s1{0%,30%{opacity:1}30.1%,100%{opacity:0}}
+      @keyframes s2{0%,33.3%{opacity:0}33.4%,63.3%{opacity:1}63.4%,100%{opacity:0}}
+      @keyframes s3{0%,66.6%{opacity:0}66.7%,96.6%{opacity:1}96.7%,100%{opacity:0}}
+      @keyframes r1{0%{transform:scaleX(0);animation-timing-function:steps(24,end)}10%,100%{transform:scaleX(1)}}
+      @keyframes r2{0%,33.3%{transform:scaleX(0);animation-timing-function:steps(27,end)}45%,100%{transform:scaleX(1)}}
+      @keyframes r3{0%,66.6%{transform:scaleX(0);animation-timing-function:steps(39,end)}84%,100%{transform:scaleX(1)}}
+      @media (prefers-reduced-motion:reduce){.l,.c{animation:none}#l1{opacity:1}.c{transform:none}}
+    </style>
+
+    <clipPath id="k1"><rect id="c1" class="c" x="70" y="222" width="380" height="36"/></clipPath>
+    <clipPath id="k2"><rect id="c2" class="c" x="70" y="222" width="430" height="36"/></clipPath>
+    <clipPath id="k3"><rect id="c3" class="c" x="70" y="222" width="615" height="36"/></clipPath>
+  </defs>
+  <rect width="1200" height="320" fill="#000"/>
+  <rect width="1200" height="320" fill="url(#blinds)"/>
+  <text class="small" x="72" y="76">Manama, Bahrain</text>
+  <text class="name" x="68" y="168">Abhijith P V</text>
+  <line x1="72" y1="196" x2="560" y2="196" stroke="#fff" stroke-opacity=".35"/>
+  <text id="l1" clip-path="url(#k1)" class="type l" x="72" y="248">AI developer in Bahrain.</text>
+  <text id="l2" clip-path="url(#k2)" class="type l" x="72" y="248">I build AI apps end to end.</text>
+  <text id="l3" clip-path="url(#k3)" class="type l" x="72" y="248">Looking for FDE and AI Solutions roles.</text>
+  <g transform="rotate(-8 1010 150)">
+    <rect x="905" y="118" width="214" height="62" fill="none" stroke="#bdbdbd" stroke-width="2"/>
+    <rect x="912" y="125" width="200" height="48" fill="none" stroke="#bdbdbd" stroke-width=".8"/>
+    <text class="stamp" x="1012" y="157" text-anchor="middle">ON FILE</text>
+  </g>
+</svg>
