@@ -14,6 +14,22 @@ I'm an AI developer at Tick Bahrain with an M.Sc. in Data Science from VIT-AP. I
 - **Putting AI into a business.** Study the system, find the gap, fit AI into it, measure the outcome.
 - **Forecasting and data science.** Time series, anomaly detection and the models behind dashboards.
 
+### Currently building
+
+**BookDesk: Free and Pro plans**<br>
+Turns your own textbooks into answers, mind maps and revision notes. It's live for invited users, and I'm now adding Free and Pro plans, payments, a profile page and a feedback section.
+
+**Status:** live (invite-only) · **Next:** payments for Pro
+
+<img src="assets/stage-bookdesk.svg" alt="BookDesk stage: Launch, the last of Plan, Build, Test, Launch" width="100%">
+
+**AI accounting app for small businesses**<br>
+Simple day-to-day accounting for businesses like cafés, with Bahrain VAT and India GST, in a cloud edition and a local-install edition.
+
+**Status:** building the ledger, invoices and owner dashboard on the business's own data · **Next:** email and WhatsApp intake
+
+<img src="assets/stage-accounting.svg" alt="AI accounting app stage: Build, the second of Plan, Build, Test, Launch" width="100%">
+
 ### Selected work
 
 | Project | What it is | Links |
