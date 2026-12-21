@@ -30,12 +30,12 @@ Turns your own textbooks into answers, mind maps and revision notes. It's live f
 
 <img src="assets/stage-bookdesk.svg" alt="BookDesk stage: Launch, the last of Plan, Build, Test, Launch" width="100%">
 
-**AI accounting app for small businesses**<br>
+**Ledgerly: AI accounting for small businesses**<br>
 Simple day-to-day accounting for businesses like cafés, with Bahrain VAT and India GST, in a cloud edition and a local-install edition.
 
 **Status:** building the ledger, invoices and owner dashboard on the business's own data · **Next:** email and WhatsApp intake
 
-<img src="assets/stage-accounting.svg" alt="AI accounting app stage: Build, the second of Plan, Build, Test, Launch" width="100%">
+<img src="assets/stage-accounting.svg" alt="Ledgerly stage: Build, the second of Plan, Build, Test, Launch" width="100%">
 
 ### Selected work
 
