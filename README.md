@@ -16,6 +16,13 @@ I'm an AI developer at Tick Bahrain with an M.Sc. in Data Science from VIT-AP. I
 
 ### Currently building
 
+**EvalGate: quality checks for AI apps**<br>
+On every code change it asks a chatbot a fixed set of questions, grades the answers, and blocks the change if they get worse. My own RAG apps will be its first test.
+
+**Status:** design and architecture written · **Next:** the core test runner
+
+<img src="assets/stage-evalgate.svg" alt="EvalGate stage: Plan, the first of Plan, Build, Test, Launch" width="100%">
+
 **BookDesk: Free and Pro plans**<br>
 Turns your own textbooks into answers, mind maps and revision notes. It's live for invited users, and I'm now adding Free and Pro plans, payments, a profile page and a feedback section.
 
